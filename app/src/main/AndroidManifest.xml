@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" >
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:hardwareAccelerated="true"
+        android:icon="@drawable/logo_s"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logo_s"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Doan6"
+        android:usesCleartextTraffic="true" >
+        <activity
+            android:name=".Views.ThanhToan"
+            android:exported="false" />
+        <activity
+            android:name=".Views.GioHang"
+            android:exported="false" />
+        <activity
+            android:name=".Views.ThongTinCaNhan"
+            android:exported="false" />
+        <activity
+            android:name=".Views.ChiTietDonHang"
+            android:exported="false" />
+        <activity
+            android:name=".Views.LichSuDonHang"
+            android:exported="false" />
+        <activity
+            android:name=".Views.DangKy"
+            android:exported="false" />
+        <activity
+            android:name=".Views.DangNhap"
+            android:exported="false" />
+        <activity
+            android:name=".Views.ManHinhCaNhan"
+            android:exported="false" />
+        <activity
+            android:name=".Views.DanhSachSanPham"
+            android:exported="false" />
+        <activity
+            android:name=".Views.SanPham"
+            android:exported="false" />
+        <activity
+            android:name=".Views.XacNhanMatKhauMoi"
+            android:exported="false" />
+        <activity
+            android:name=".Views.NhapOtpQuenMk"
+            android:exported="false" />
+        <activity
+            android:name=".Views.EmailQuenMatKhau"
+            android:exported="false" />
+        <activity
+            android:name=".Views.DanhMuc"
+            android:exported="false" />
+        <activity
+            android:name=".Views.TimKiem"
+            android:exported="false" />
+        <activity
+            android:name=".Views.TrangChu"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>
